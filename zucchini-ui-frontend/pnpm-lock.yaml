@@ -42,8 +42,8 @@ importers:
         specifier: 15.8.1
         version: 15.8.1
       pure-uuid:
-        specifier: 2.0.0
-        version: 2.0.0
+        specifier: 3.0.0
+        version: 3.0.0
       query-string:
         specifier: 9.5.1
         version: 9.5.1
@@ -4576,8 +4576,8 @@ packages:
   pure-rand@7.0.1:
     resolution: {integrity: sha512-oTUZM/NAZS8p7ANR3SHh30kXB+zK2r2BPcEn/awJIbOvq82WoMN4p62AWWp3Hhw50G0xMsw1mhIBLqHw64EcNQ==}
 
-  pure-uuid@2.0.0:
-    resolution: {integrity: sha512-xJzjKStYxaGLtRcrTObZx0XE63h+pdTxqrLZaPtpeIn/fKllOeOkYrAwKjpLMlEr+/dFMFHfDDxTElVn6Sb/Gg==}
+  pure-uuid@3.0.0:
+    resolution: {integrity: sha512-nHWCHJJWCmDuMAfg29E37rj/w0ixtqyz6kv+TV0lg++iP6PIyuRpgIYOMRUalFrQOqYfzAJQ+Au1CNDIpJxatw==}
     engines: {node: '>=8.0.0'}
 
   pvtsutils@1.3.6:
@@ -10700,7 +10700,7 @@ snapshots:
 
   pure-rand@7.0.1: {}
 
-  pure-uuid@2.0.0: {}
+  pure-uuid@3.0.0: {}
 
   pvtsutils@1.3.6:
     dependencies:
